@@ -30,15 +30,15 @@
 
 ## Установка зависимостей
 
-pip install -r requirements.txt
+> `$ pip install -r requirements.txt`
 
 
 ## Запуск тестов
 
-python -m pytest -v --alluredir=allure-results
+> `$ python -m pytest -v --alluredir=allure-results`
 
 
 ## Формирование отчета Allure
 
-allure serve allure-results
+> `$ allure serve allure-results`
 
